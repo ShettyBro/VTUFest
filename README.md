@@ -1,9 +1,8 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/VTU%20Youth%20Fest-2026-d4af37?style=for-the-badge&labelColor=0f172a&color=d4af37" />
-<img src="https://img.shields.io/badge/Built%20With-AI%20Tools-blueviolet?style=for-the-badge&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/Status-Live-10b981?style=for-the-badge&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/License-Private-ef5350?style=for-the-badge&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/Status-Completed%20(Jan--Aug%202026)-10b981?style=for-the-badge&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-ef5350?style=for-the-badge&labelColor=0f172a" />
 
 </div>
 
@@ -11,13 +10,25 @@
 
 <div align="center">
 
-# 🎭 VTU Youth Fest 2026
-### A Full-Stack, AI-Assisted Digital Ecosystem for University-Scale Cultural Fest Management
+# VTU Youth Fest 2026
+### Full-Stack Digital Platform for the 25th VTU Youth Festival
 
-> Engineered end-to-end with **AI-assisted tooling** — from database schema to UI components.
-> Handling **registrations, scheduling, volunteer ops, payments, ID cards, and live event management** for thousands of participants across hundreds of colleges.
+> **Live Site (Jan–Aug 2026):** [vtufest2026.acharyahabba.com](https://vtufest2026.acharyahabba.com/)  
+> Handled **2,889 students** across **86+ colleges** (**2,525 approved applications**), **₹5.08 lakh** in verified payments, **2,764 QR codes**, and **431 volunteers** on the Android QR check-in app.
 
 </div>
+
+---
+
+## Screenshots
+
+| | |
+|---|---|
+| ![VTU Fest Screenshot 1](docs/screenshots/1.png) | ![VTU Fest Screenshot 2](docs/screenshots/2.png) |
+| ![VTU Fest Screenshot 3](docs/screenshots/3.png) | ![VTU Fest Screenshot 4](docs/screenshots/4.png) |
+| ![VTU Fest Screenshot 5](docs/screenshots/5.png) | ![VTU Fest Screenshot 6](docs/screenshots/6.png) |
+
+![VTU Fest Screenshot 7](docs/screenshots/7.png)
 
 ---
 
@@ -403,52 +414,34 @@ git clone https://github.com/[org]/Acharya-VTU-Habba-app.git
 
 ---
 
-## 🤖 Built Fully with AI Tools
-
-> This entire platform — spanning **3 repositories**, a **7 MB+ PostgreSQL schema**, **9 role-based dashboards**, a **custom Greedy Graph scheduling engine**, and a **Kotlin Jetpack Compose Android app** — was designed, architected, and implemented end-to-end with **AI-assisted development tools**.
-
-| Layer | AI Contribution |
-|---|---|
-| **Database Schema** | Full relational model — tables, constraints, indexes, segmented event tables |
-| **Backend API** | Express route scaffolding, middleware chains, JWT auth flows |
-| **Scheduling Engine** | Greedy Graph Allocation algorithm design + implementation |
-| **Frontend SPA** | React components, glassmorphism CSS system, RBAC route guards |
-| **Android App** | Jetpack Compose UI, Retrofit API layer, ML Kit QR scanner |
-| **ID Card Pipeline** | ExcelJS template logic, QR binding, per-college ZIP packaging |
-| **Email Templates** | MJML HTML transactional email templates |
-| **Azure Integration** | SAS token generation flow, blob upload/download architecture |
-| **Documentation** | Architecture reports, UI/UX specs, API references, this README |
-
----
-
-## 👥 Authors
+## Authors
 
 | Name | Role |
 |---|---|
-| **Rohith Reddy B** | Co-Author · Full Stack Development |
-| **SudeepBro** | Co-Author · Full Stack Development |
+| **Rohith Reddy B** | Co-Author · Frontend & Full Stack Development |
+| **Sudeep J Shivashettar (SudeepBro)** | Co-Author · Backend, Database, Android App & Deployment |
 
 ---
 
-## 🔗 Related Repositories
+## Related Repositories
 
 | Repo | Visibility | Description |
 |---|---|---|
-| `VTUFest` | Private | React 18 + Vite Web SPA (this repo) |
+| `VTUFest` | Public | React 18 + Vite Web SPA (this repo) |
 | `VTU-FEST_SERVER` | Private | Node.js + Express + PostgreSQL Backend |
 | `Acharya-VTU-Habba-app` | Private | Kotlin + Jetpack Compose Android App |
 
 ---
 
-## 🔒 License
+## License
 
-All three repositories are **private and proprietary**.  
-The codebase is intended exclusively for use within the **VTU Youth Fest 2026** event infrastructure at Acharya Institute of Technology, Bengaluru.
+All rights reserved. See [LICENSE](./LICENSE).  
+The backend (`VTU-FEST_SERVER`) and Android (`Acharya-VTU-Habba-app`) repositories remain private and proprietary to the **VTU Youth Fest 2026** infrastructure at Acharya Institute of Technology, Bengaluru.
 
 ---
 
 <div align="center">
 
-**VTU Youth Fest 2026** &nbsp;·&nbsp; Built with ❤️ and 🤖 AI &nbsp;·&nbsp; Acharya Institute of Technology, Bengaluru
+**VTU Youth Fest 2026** &nbsp;·&nbsp; Acharya Institute of Technology, Bengaluru
 
 </div>
