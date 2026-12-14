@@ -435,8 +435,9 @@ git clone https://github.com/[org]/Acharya-VTU-Habba-app.git
 
 ## License
 
-All rights reserved. See [LICENSE](./LICENSE).  
-The backend (`VTU-FEST_SERVER`) and Android (`Acharya-VTU-Habba-app`) repositories remain private and proprietary to the **VTU Youth Fest 2026** infrastructure at Acharya Institute of Technology, Bengaluru.
+Copyright (c) 2026 Rohith Reddy B & Sudeep J Shivashettar / Acharya Institute of Technology. **All Rights Reserved.**  
+This codebase is proprietary and not open source. No permission is granted to copy, modify, redistribute, or use any part of this repository without explicit written authorization.  
+The backend (`VTU-FEST_SERVER`) and Android (`Acharya-VTU-Habba-app`) repositories remain private.
 
 ---
 
